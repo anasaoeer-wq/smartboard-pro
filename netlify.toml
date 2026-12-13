@@ -1,6 +1,6 @@
 [build]
-  publish = "."
-  command = ""
+  command = "rm -rf dist smartboard-pro-repo.zip && mkdir -p dist && cat smartboard-pro-repo.zip.b64.* | base64 -d > smartboard-pro-repo.zip && unzip -q smartboard-pro-repo.zip -d dist"
+  publish = "dist"
 
 [[headers]]
   for = "/*"
