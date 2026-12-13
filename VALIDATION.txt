@@ -1,0 +1,4 @@
+JavaScript syntax check: PASS
+HTML entrypoint: present
+Netlify config: present
+Redirects: present
